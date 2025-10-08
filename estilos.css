@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f3f6f4;
+  color: #333;
+}
+
+/* Encabezado */
+header {
+  background: #0b6623;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 60px;
+  height: 60px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #f0b429;
+}
+
+/* Banner */
+.banner {
+  background: url('campo.jpg') no-repeat center/cover;
+  text-align: center;
+  color: white;
+  padding: 120px 20px;
+}
+
+.banner h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: #f0b429;
+  color: #0b6623;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background: #ffd65a;
+}
+
+/* Productos */
+.productos {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.productos h2 {
+  color: #0b6623;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.card h3 {
+  color: #0b6623;
+  margin-top: 10px;
+}
+
+.card a {
+  display: block;
+  margin-top: 10px;
+  color: #f0b429;
+  font-weight: bold;
+}
+
+/* Contacto */
+.contacto {
+  background: #0b6623;
+  color: white;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.contacto .mapa {
+  margin-top: 20px;
+}
+
+footer {
+  background: #064d19;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
